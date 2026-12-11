@@ -1,13 +1,22 @@
 <%- include('partials/header') %>
 
-<section class="hero">
-  <h2>Bem-vindo à Página Inicial</h2>
-  <p>Este é um projeto de exemplo usando <strong>Node.js</strong>, <strong>Express</strong> e <strong>EJS</strong>.</p>
-  <p>Navegue pelo menu para conhecer mais sobre nós.</p>
+<section class="card-secao hero">
+  <p>Este projeto usa <strong>Node.js</strong>, <strong>Express</strong> e <strong>EJS</strong> para servir páginas dinâmicas com partials reutilizáveis.</p>
+  <p>Navegue pelo menu lateral para explorar as seções.</p>
   <div class="botoes">
-    <a href="/sobre" class="btn">Saiba Mais</a>
-    <a href="/servicos" class="btn">Ver Serviços</a>
+    <a href="/sobre" class="btn">👥 Sobre Nós</a>
+    <a href="/servicos" class="btn btn-outline">⚙️ Ver Serviços</a>
   </div>
+</section>
+
+<section class="card-secao destaque">
+  <h3>Destaques do Projeto</h3>
+  <ul class="lista-icones">
+    <li>✅ Rotas GET com Express</li>
+    <li>✅ Templates EJS com partials</li>
+    <li>✅ CSS externo separado</li>
+    <li>✅ Menu lateral e rodapé reutilizáveis</li>
+  </ul>
 </section>
 
 <%- include('partials/footer') %>

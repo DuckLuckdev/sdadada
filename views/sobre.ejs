@@ -1,15 +1,28 @@
 <%- include('partials/header') %>
 
-<section>
-  <h2>Sobre Nós</h2>
+<section class="card-secao">
   <p>Somos uma equipe apaixonada por tecnologia e desenvolvimento de software.</p>
   <p>Nossa missão é criar soluções digitais de qualidade, unindo boas práticas de programação com design moderno.</p>
-  <ul>
-    <li>✔ Experiência em desenvolvimento web</li>
-    <li>✔ Foco em usabilidade e performance</li>
-    <li>✔ Comprometimento com o cliente</li>
-  </ul>
-  <a href="/contato" class="btn">Entre em Contato</a>
+
+  <div class="cards-grid">
+    <div class="info-card">
+      <span class="info-icon">🚀</span>
+      <h4>Experiência</h4>
+      <p>Anos de atuação em desenvolvimento web e mobile.</p>
+    </div>
+    <div class="info-card">
+      <span class="info-icon">🎯</span>
+      <h4>Foco</h4>
+      <p>Usabilidade, performance e código limpo.</p>
+    </div>
+    <div class="info-card">
+      <span class="info-icon">🤝</span>
+      <h4>Comprometimento</h4>
+      <p>Entrega no prazo com qualidade garantida.</p>
+    </div>
+  </div>
+
+  <a href="/contato" class="btn">✉️ Entre em Contato</a>
 </section>
 
 <%- include('partials/footer') %>

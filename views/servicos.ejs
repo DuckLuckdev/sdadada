@@ -1,17 +1,18 @@
 <%- include('partials/header') %>
 
-<section>
-  <h2>Nossos Serviços</h2>
-  <p>Confira o que oferecemos para o seu negócio:</p>
-  <div class="cards">
+<section class="card-secao">
+  <p>Confira o que oferecemos para o seu projeto ou negócio:</p>
+
+  <div class="cards-grid">
     <% servicos.forEach(servico => { %>
-      <div class="card">
-        <h3><%= servico.nome %></h3>
+      <div class="info-card servico-card">
+        <h4><%= servico.nome %></h4>
         <p><%= servico.descricao %></p>
       </div>
     <% }) %>
   </div>
-  <a href="/contato" class="btn">Solicite um Orçamento</a>
+
+  <a href="/contato" class="btn">📋 Solicite um Orçamento</a>
 </section>
 
 <%- include('partials/footer') %>

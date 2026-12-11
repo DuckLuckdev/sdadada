@@ -3,17 +3,30 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title><%= titulo %></title>
+  <title><%= titulo %> | DevPortal</title>
   <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/tema.css">
 </head>
 <body>
-  <header>
-    <h1>Meu Site</h1>
-    <nav>
-      <a href="/">Início</a>
-      <a href="/sobre">Sobre</a>
-      <a href="/servicos">Serviços</a>
-      <a href="/contato">Contato</a>
-    </nav>
-  </header>
-  <main>
+
+  <%- include('titulo') %>
+
+  <div class="layout">
+
+    <!-- Menu lateral -->
+    <aside class="sidebar">
+      <nav>
+        <ul>
+          <li><a href="/">🏠 Início</a></li>
+          <li><a href="/sobre">👥 Sobre</a></li>
+          <li><a href="/servicos">⚙️ Serviços</a></li>
+          <li><a href="/contato">✉️ Contato</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Conteúdo principal -->
+    <main class="conteudo">
+      <div class="pagina-titulo">
+        <h2><%= titulo %></h2>
+      </div>
